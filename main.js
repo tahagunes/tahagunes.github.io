@@ -42,6 +42,8 @@ const EN = {
   "p.chat.t": "Real-Time Messaging",
   "p.chat": "An event-driven, JWT-secured messaging backend that scales with RabbitMQ queues and Redis caching.",
   "p.longway": "A logistics platform connecting cargo owners with drivers: job postings, Google Maps location services, email verification and an admin panel.",
+  "p.story.t": "Story-to-Animation Agent Team",
+  "p.story": "A 17-agent Claude Code team that turns a story idea into a vertical short animated video: script, character design, cloned voice, animation and editing with Remotion, then SEO and one-click publishing to YouTube, Instagram and TikTok. Includes an isometric dashboard to watch the agents live.",
   "p.ent.t": "Enterprise Next.js Dashboards",
   "p.ent": "TypeScript enterprise admin dashboards (IKABS, AVBI) talking to .NET backends, along with their service layers.",
   more: "Other work",
