@@ -41,9 +41,16 @@ const EN = {
   "p.tefas": "A service exposing Turkey's electronic fund information system (TEFAS) as a REST API: live and historical fund prices, portfolio analysis, Swagger docs.",
   "p.chat.t": "Real-Time Messaging",
   "p.chat": "An event-driven, JWT-secured messaging backend that scales with RabbitMQ queues and Redis caching.",
-  "p.longway": "A logistics platform connecting cargo owners with drivers: job postings, Google Maps location services, email verification and an admin panel.",
-  "p.story.t": "Story-to-Animation Agent Team",
-  "p.story": "A 17-agent Claude Code team that turns a story idea into a vertical short animated video: script, character design, cloned voice, animation and editing with Remotion, then SEO and one-click publishing to YouTube, Instagram and TikTok. Includes an isometric dashboard to watch the agents live.",
+  "p.longway.t": "Longway logistics platform",
+  "story.unmute": "Unmute",
+  "story.mute": "Mute",
+  "story.eyebrow": "AI agents · Claude Code",
+  "story.title": "Story-to-Animation Agent Team",
+  "story.desc": "A 17-agent Claude Code team that turns a rough story idea into a 1–3 minute vertical (9:16) cartoon with a twist ending for YouTube Shorts, Instagram Reels and TikTok. Channel name, tone and video format are customizable from a single config file.",
+  "story.b1": "<b>A team that learns</b> — Scriptwriter, character designer, aligner, director, sound-effects, editor and thumbnail agents, plus SEO, description and publisher agents for each platform. Every agent keeps a lesson notebook; feedback becomes general rules the agents read on every run.",
+  "story.b2": "<b>Voice and animation</b> — Narration in my own cloned voice with Chatterbox Multilingual TTS (local, on CPU, free); word-level alignment with faster-whisper. The animation engine is written in Remotion (React/TypeScript); every visual is drawn in code (SVG), with no image generation.",
+  "story.b3": "<b>Video Production Office</b> — A dependency-free Node.js dashboard: an isometric office showing each agent's live status and daily token usage; start stories, approve scripts, give feedback and publish with one click via the YouTube, Instagram and TikTok APIs. Agents never publish on their own.",
+  "story.shot": "The Video Production Office dashboard: live agent status, stories and the steps from production to publishing.",
   "p.ent.t": "Enterprise Next.js Dashboards",
   "p.ent": "TypeScript enterprise admin dashboards (IKABS, AVBI) talking to .NET backends, along with their service layers.",
   more: "Other work",
@@ -94,6 +101,24 @@ if (!GAME_READY) {
   b.classList.add("disabled");
   b.removeAttribute("href");
   b.setAttribute("aria-disabled", "true");
+}
+
+// featured video: play muted only while visible, opt-in sound
+const vid = document.getElementById("storyVid");
+const sndBtn = document.getElementById("soundBtn");
+if (vid) {
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const syncSnd = () => sndBtn && sndBtn.setAttribute("aria-pressed", String(!vid.muted));
+  new IntersectionObserver(es => es.forEach(en => {
+    if (en.isIntersecting) { if (!still) vid.play().catch(() => {}); }
+    else if (!vid.paused) vid.pause();
+  }), { threshold: 0.35 }).observe(vid);
+  vid.addEventListener("volumechange", syncSnd);
+  if (sndBtn) sndBtn.addEventListener("click", () => {
+    vid.muted = !vid.muted;
+    if (!vid.muted) vid.play().catch(() => {});
+    syncSnd();
+  });
 }
 
 // spotlight + card glow

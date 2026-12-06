@@ -133,6 +133,21 @@ a:hover .arr{transform:translate(2px,-2px)}
 .eyebrow{font-size:11.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent)}
 .game-title{font-family:var(--display);font-weight:700;font-size:1.8rem;letter-spacing:-.02em;margin:4px 0 8px}
 .game-body>p{color:var(--muted);font-size:.95rem}
+/* featured project with video */
+@media (min-width:640px){.game.feature{grid-template-columns:240px 1fr}}
+.feature-media{padding:20px 16px}
+.vid-wrap{position:relative;width:100%;max-width:240px}
+.feature-vid{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:12px;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.sound-btn{position:absolute;top:8px;right:8px;font-size:11px;font-weight:500;padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(10,12,16,.62);color:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.sound-btn:hover{background:var(--accent);border-color:var(--accent)}
+.sound-btn .s-on,.sound-btn[aria-pressed="true"] .s-off{display:none}
+.sound-btn[aria-pressed="true"] .s-on{display:inline}
+.feature .game-title{line-height:1.15}
+.game-body .bullets{margin:14px 0 4px}
+.feature-shot{grid-column:1/-1;padding:0 16px 16px}
+@media (min-width:640px){.feature-shot{padding:0 24px 24px}}
+.feature-shot img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.feature-shot figcaption{margin-top:10px;font-size:.82rem}
 .badge{font-size:11.5px;padding:6px 11px;border-radius:999px;border:1px dashed var(--line);color:var(--muted)}
 
 /* cards */

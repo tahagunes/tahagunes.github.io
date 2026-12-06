@@ -160,14 +160,35 @@
           </div>
         </article>
 
-        <div class="cards">
-          <a class="card" href="https://github.com/tahagunes/my-passive-income" target="_blank" rel="noopener">
-            <div class="card-head"><span class="card-icon">▶</span><span class="arr">↗</span></div>
-            <h4 data-i18n="p.story.t">Hikayeden Animasyona Ajan Ekibi</h4>
-            <p data-i18n="p.story">Bir hikaye fikrini dikey kısa animasyon videosuna çeviren 17 ajanlı Claude Code ekibi: senaryo, karakter tasarımı, klon ses, Remotion ile animasyon ve montaj; ardından YouTube, Instagram ve TikTok için SEO ve tek tuşla yayın. Ajanları canlı izlemek için izometrik bir panel de içeriyor.</p>
-            <ul class="tags"><li>Claude Code</li><li>Multi-agent</li><li>Remotion</li><li>Python</li><li>TTS</li></ul>
-          </a>
+        <!-- Featured: agent team -->
+        <article class="game feature">
+          <div class="game-art feature-media">
+            <div class="vid-wrap">
+              <video id="storyVid" class="feature-vid" src="assets/projects/story-agents/ornek.mp4" poster="assets/projects/story-agents/poster.jpg" width="540" height="960" muted loop playsinline controls preload="none" aria-label="Ajan ekibinin ürettiği örnek video"></video>
+              <button class="sound-btn mono" id="soundBtn" type="button" aria-pressed="false"><span class="s-off" data-i18n="story.unmute">Sesi aç</span><span class="s-on" data-i18n="story.mute">Sesi kapat</span></button>
+            </div>
+          </div>
+          <div class="game-body">
+            <p class="eyebrow mono" data-i18n="story.eyebrow">Yapay zekâ ajanları · Claude Code</p>
+            <h4 class="game-title" data-i18n="story.title">Hikayeden Animasyona Ajan Ekibi</h4>
+            <p data-i18n="story.desc">Kaba bir hikaye fikrini YouTube Shorts, Instagram Reels ve TikTok için 1–3 dakikalık, sonu ters köşeyle biten dikey (9:16) bir çizgi film videosuna çeviren 17 ajanlı Claude Code ekibi. Kanal adı, ton ve video formatı tek bir ayar dosyasından özelleştirilebiliyor.</p>
+            <ul class="bullets">
+              <li data-i18n="story.b1"><b>Öğrenen ekip</b> — Senarist, karakter tasarımcı, hizalayıcı, yönetmen, efektçi, montajcı, kapak tasarımcı ve her platform için SEO, açıklama ve yayıncı ajanları. Her ajanın bir ders defteri var; geri bildirimler, her çalıştırmada okunan genel kurallara dönüşüyor.</li>
+              <li data-i18n="story.b2"><b>Ses ve animasyon</b> — Seslendirme, Chatterbox Multilingual TTS ile klonlanmış kendi sesim (yerelde, CPU'da, ücretsiz); kelime düzeyinde hizalama faster-whisper ile. Animasyon motoru Remotion (React/TypeScript) ile yazıldı; tüm görseller kodla (SVG) çiziliyor, görüntü üretimi yok.</li>
+              <li data-i18n="story.b3"><b>Video Üretim Ofisi</b> — Bağımlılıksız Node.js paneli: izometrik ofiste her ajanın canlı durumu ve günlük token kullanımı; hikaye başlatma, senaryo onayı, geri bildirim ve YouTube, Instagram, TikTok API'leriyle tek tıkla yayın. Ajanlar kendi başına asla yayın yapmıyor.</li>
+            </ul>
+            <ul class="tags"><li>Claude Code</li><li>Multi-agent</li><li>Python</li><li>TypeScript</li><li>Remotion</li><li>Node.js</li><li>Chatterbox TTS</li><li>faster-whisper</li></ul>
+            <div class="cta-row">
+              <a class="btn primary" href="https://github.com/tahagunes/my-passive-income" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+          <figure class="feature-shot">
+            <a href="assets/projects/story-agents/ajan-ofisi.jpg" target="_blank" rel="noopener"><img src="assets/projects/story-agents/ajan-ofisi.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Video Üretim Ofisi paneli: izometrik ofiste ajan masaları, sağda hikaye listesi ve üretim adımları"></a>
+            <figcaption class="muted small" data-i18n="story.shot">Video Üretim Ofisi paneli: ajanların canlı durumu, hikayeler ve üretimden yayına adımlar.</figcaption>
+          </figure>
+        </article>
 
+        <div class="cards">
           <a class="card" href="https://github.com/tahagunes/project-analysis-agent-team" target="_blank" rel="noopener">
             <div class="card-head"><span class="card-icon">⌘</span><span class="arr">↗</span></div>
             <h4>AI Project Analysis Team</h4>
@@ -195,17 +216,11 @@
             <p data-i18n="p.chat">RabbitMQ kuyrukları ve Redis önbelleği ile ölçeklenen, JWT korumalı olay güdümlü mesajlaşma backend'i.</p>
             <ul class="tags"><li>Node.js</li><li>RabbitMQ</li><li>Redis</li><li>MongoDB</li></ul>
           </a>
-
-          <a class="card" href="https://github.com/tahagunes/LONGWAY-FE-BE" target="_blank" rel="noopener">
-            <div class="card-head"><span class="card-icon">⟶</span><span class="arr">↗</span></div>
-            <h4>Longway</h4>
-            <p data-i18n="p.longway">Yük sahiplerini sürücülerle buluşturan lojistik platformu: ilan sistemi, Google Maps ile konum servisleri, e-posta doğrulama ve yönetim paneli.</p>
-            <ul class="tags"><li>React</li><li>Node.js</li><li>MySQL</li><li>AWS</li></ul>
-          </a>
         </div>
 
         <h4 class="sub-title mono" data-i18n="more">Diğer çalışmalar</h4>
         <ul class="mini">
+          <li><a href="https://github.com/tahagunes/LONGWAY-FE-BE" target="_blank" rel="noopener"><span data-i18n="p.longway.t">Longway lojistik platformu</span><span class="mono muted">React · Node.js · MySQL · AWS</span></a></li>
           <li><a href="https://github.com/tahagunes/FE.IKABS-P" target="_blank" rel="noopener"><span data-i18n="p.ent.t">Kurumsal Next.js Panelleri</span><span class="mono muted">Next.js · TypeScript · .NET</span></a></li>
           <li><a href="https://github.com/tahagunes/nestjs-prisma" target="_blank" rel="noopener"><span>NestJS + Prisma API</span><span class="mono muted">TypeScript · PostgreSQL</span></a></li>
           <li><a href="https://github.com/tahagunes/GetirClone" target="_blank" rel="noopener"><span data-i18n="p.getir">Market uygulaması (React Native)</span><span class="mono muted">React Native · Redux</span></a></li>
