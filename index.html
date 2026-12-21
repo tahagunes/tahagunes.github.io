@@ -71,7 +71,7 @@
       <!-- ABOUT -->
       <section id="about" class="sec">
         <h3 class="sec-title mono"><span>01</span> <span data-i18n="nav.about">Hakkımda</span></h3>
-        <p data-i18n="about.p1">3+ yıllık deneyime sahip bir <strong>Full Stack Developer</strong>'ım. Çevik ekiplerde yüksek hacimli finansal sistemler tasarlıyorum: eski bir bankacılık monolitinin mikroservislere taşınmasında yer aldım, dağıtık işlemler için <strong>Saga pattern</strong> uyguladım ve ödeme gecikmelerini, hata oranlarını ve sayfa yükleme sürelerini belirgin şekilde düşürdüm.</p>
+        <p data-i18n="about.p1">3+ yıllık deneyime sahip bir <strong>Full Stack Developer</strong>'ım. Çevik ekiplerde bankacılık, fintech ve holding müşterileri için güvenli, yüksek hacimli kurumsal web uygulamaları geliştiriyorum: eski bir bankacılık monolitinin mikroservislere taşınmasında yer aldım, dağıtık ödeme işlemlerinde veri tutarlılığı için <strong>Saga pattern</strong> uyguladım; ödeme gecikmelerini, ödeme hatalarını ve sayfa yükleme sürelerini düşürdüm.</p>
         <p data-i18n="about.p2">Uzmanlığım <strong>.NET ve React</strong> ekseninde; mikroservis mimarisi, CI/CD otomasyonu, veritabanı optimizasyonu ve web güvenliği üzerine yoğunlaşıyor. İş dışında Unity ile mobil oyunlar geliştiriyor, yapay zekâ ajanlarıyla deneyler yapıyorum.</p>
         <p class="muted" data-i18n="about.p3">Dokuz Eylül Üniversitesi Bilgisayar Mühendisliği mezunuyum (2018–2024).</p>
 
@@ -93,12 +93,13 @@
             <h4>Full Stack Developer · <span class="accent">Nicesoft</span></h4>
             <p class="muted small" data-i18n="exp1.loc">Ankara · Uzaktan</p>
             <ul class="bullets">
-              <li data-i18n="exp1.b1"><b>Linktera E-Cüzdan Platformu</b> — Yüksek hacimli günlük işlemleri karşılayan backend servislerini tasarladım; dağıtık işlemlerde ACID tutarlılığı için Saga pattern uyguladım, ödeme gecikmesini ve sorgu performansını iyileştirdim.</li>
-              <li data-i18n="exp1.b2"><b>AktifBank İş Akışı Yönetimi</b> — React/Next.js arayüzü ve .NET Core backend'i geliştirdim; manuel onay süreçlerini dijitalleştirdim, servisleri Docker ile Kubernetes'e hazır hale getirdim.</li>
-              <li data-i18n="exp1.b3"><b>Intertech · Monolitten Mikroservislere</b> — Eski bir bankacılık monolitinin bağımsız servislere taşınmasında RabbitMQ ile olay güdümlü mimari tasarladım, Infrastructure as Code ilkelerini uyguladım.</li>
-              <li data-i18n="exp1.b4"><b>CI/CD &amp; Kalite</b> — Jenkins pipeline'larıyla sürüm döngülerini kısalttım, SonarQube ile kod kalitesi standartları kurdum ve junior geliştiricilere mentorluk yaptım.</li>
+              <li data-i18n="exp1.b1"><b>Linktera E-Cüzdan Platformu</b> — Yüksek hacimli günlük işlemleri karşılayan .NET Core backend servisleri geliştirdim; dağıtık ödeme akışlarında veri tutarlılığı için telafi işlemli Saga pattern uyguladım, ödeme gecikmesini azalttım, API güvenliğini JWT ve OWASP pratikleriyle güçlendirdim.</li>
+              <li data-i18n="exp1.b2"><b>AktifBank İş Akışı Yönetimi</b> — React/Next.js arayüzü ile ASP.NET Core / Entity Framework Core backend'inden oluşan çok katmanlı iş akışı sistemini geliştirdim; manuel onay süreçlerini otomatikleştirdim, servisleri Docker ile Kubernetes'e hazır hale getirdim.</li>
+              <li data-i18n="exp1.b3"><b>Intertech · Monolitten Mikroservislere</b> — Eski bir bankacılık monolitinin bağımsız mikroservislere taşınmasında yer aldım; servisler arası asenkron iletişimi RabbitMQ ile sağlayan olay güdümlü mimariye katkı verdim.</li>
+              <li data-i18n="exp1.b4"><b>CI/CD &amp; Kalite</b> — Jenkins pipeline'larıyla sürüm döngülerini kısalttım, SonarQube kalite kapılarıyla teknik borcu azalttım, teknik tasarım ve API dokümanları yazdım, junior geliştiricilere mentorluk yaptım.</li>
+              <li data-i18n="exp1.b5"><b>Yapay Zekâ Destekli Geliştirme</b> — Ajan tabanlı kodlama araçlarını kod üretimi, refactoring, birim testi yazımı ve kod incelemesi için günlük geliştirme sürecine dahil ettim.</li>
             </ul>
-            <ul class="tags"><li>.NET Core</li><li>React</li><li>Next.js</li><li>RabbitMQ</li><li>Kubernetes</li><li>Jenkins</li><li>Saga</li></ul>
+            <ul class="tags"><li>ASP.NET Core</li><li>EF Core</li><li>React</li><li>Next.js</li><li>RabbitMQ</li><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>Saga</li></ul>
           </div>
         </article>
 
@@ -108,12 +109,12 @@
             <h4>Full Stack Developer · <span class="accent">Idespark</span></h4>
             <p class="muted small" data-i18n="exp2.loc">İzmir · Ofiste</p>
             <ul class="bullets">
-              <li data-i18n="exp2.b1"><b>Yaşar Holding · Ödeme Sistemleri</b> — PCI-DSS farkındalığıyla güvenli bir ödeme geçidi geliştirdim; sağlam doğrulama ile ödeme hatalarını azalttım, birden fazla ödeme sağlayıcısını entegre ettim.</li>
+              <li data-i18n="exp2.b1"><b>Yaşar Holding · Ödeme Sistemleri</b> — ASP.NET Core ile PCI-DSS yönergelerini izleyen güvenli bir ödeme geçidi geliştirdim; sağlam doğrulama ve hata yönetimiyle ödeme hatalarını azalttım, harici ödeme sağlayıcılarını entegre ettim.</li>
               <li data-i18n="exp2.b2"><b>Arkas Holding · Web Performansı</b> — arkaslojistik.com.tr ve shipeedy.com platformlarını yeniden tasarladım; Lighthouse skorlarını yükselttim, bundle boyutlarını küçülttüm, gerçek zamanlı gönderi takibi ekledim.</li>
               <li data-i18n="exp2.b3"><b>Arkas Sanat · Rezervasyon &amp; Biletleme</b> — Uçtan uca rezervasyon sistemi kurdum; gerçek zamanlı bilet onayı ve olay güdümlü bildirim servisleri geliştirdim.</li>
-              <li data-i18n="exp2.b4"><b>Mimari &amp; Test</b> — Ölçeklenebilir .NET Core mikroservisleri, Swagger dokümanlı REST API'ler, yeniden kullanılabilir UI bileşen kütüphanesi; xUnit ve SonarQube kalite kapıları.</li>
+              <li data-i18n="exp2.b4"><b>Mimari &amp; Test</b> — Repository ve Unit of Work desenleriyle çok katmanlı .NET Core servisleri, MSSQL indeks ve sorgu optimizasyonu, Swagger dokümanlı REST API'ler, yeniden kullanılabilir UI bileşen kütüphanesi; xUnit testleri ve SonarQube kalite kapıları.</li>
             </ul>
-            <ul class="tags"><li>.NET Core</li><li>React</li><li>Redux</li><li>MSSQL</li><li>xUnit</li><li>SonarQube</li></ul>
+            <ul class="tags"><li>ASP.NET Core</li><li>EF Core</li><li>React</li><li>TypeScript</li><li>Redux</li><li>MSSQL</li><li>xUnit</li><li>SonarQube</li></ul>
           </div>
         </article>
 
@@ -234,11 +235,13 @@
       <section id="skills" class="sec">
         <h3 class="sec-title mono"><span>04</span> <span data-i18n="nav.skills">Yetenekler</span></h3>
         <div class="skills">
-          <div><h5 class="mono">Backend</h5><ul class="tags"><li>C#</li><li>.NET Core</li><li>Node.js</li><li>NestJS</li><li>Java</li><li>REST</li><li>GraphQL</li><li>JWT</li></ul></div>
-          <div><h5 class="mono">Frontend</h5><ul class="tags"><li>React</li><li>Next.js</li><li>TypeScript</li><li>React Native</li><li>Redux</li></ul></div>
-          <div><h5 class="mono" data-i18n="sk.arch">Mimari</h5><ul class="tags"><li>Microservices</li><li>Event-Driven</li><li>CQRS</li><li>Saga</li><li>DDD</li><li>SOLID</li></ul></div>
-          <div><h5 class="mono" data-i18n="sk.data">Veri</h5><ul class="tags"><li>PostgreSQL</li><li>MSSQL</li><li>MongoDB</li><li>Redis</li><li>RabbitMQ</li></ul></div>
-          <div><h5 class="mono">DevOps</h5><ul class="tags"><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>GitHub Actions</li><li>AWS</li><li>Elastic</li><li>SonarQube</li></ul></div>
+          <div><h5 class="mono">Backend</h5><ul class="tags"><li>C#</li><li>.NET Core</li><li>ASP.NET Core</li><li>Entity Framework Core</li><li>Node.js</li><li>NestJS</li><li data-i18n="sk.java">Java Spring (staj)</li><li>REST</li><li>GraphQL</li><li>JWT</li></ul></div>
+          <div><h5 class="mono">Frontend</h5><ul class="tags"><li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript</li><li>React Native</li><li>Redux</li><li>HTML5</li><li>CSS3</li></ul></div>
+          <div><h5 class="mono" data-i18n="sk.arch">Mimari</h5><ul class="tags"><li>Microservices</li><li>Event-Driven</li><li>CQRS</li><li>Saga</li><li>DDD</li><li>SOLID</li><li>Design Patterns</li><li>N-Tier</li></ul></div>
+          <div><h5 class="mono" data-i18n="sk.data">Veri</h5><ul class="tags"><li>PostgreSQL</li><li>MSSQL</li><li>T-SQL</li><li>MongoDB</li><li>Redis</li><li>RabbitMQ</li></ul></div>
+          <div><h5 class="mono">DevOps</h5><ul class="tags"><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>GitHub Actions</li><li>Git</li><li>Azure DevOps / TFS</li><li>AWS</li><li>Elastic</li></ul></div>
+          <div><h5 class="mono" data-i18n="sk.test">Test ve Kalite</h5><ul class="tags"><li>xUnit</li><li>Integration Testing</li><li>SonarQube</li></ul></div>
+          <div><h5 class="mono" data-i18n="sk.ai">Yapay Zekâ</h5><ul class="tags"><li>Claude Code</li><li>GitHub Copilot</li><li>Cursor</li><li>Multi-agent</li><li>LLM API</li></ul></div>
           <div><h5 class="mono" data-i18n="sk.game">Oyun</h5><ul class="tags"><li>Unity 6</li><li>C#</li><li>URP</li><li>Android</li></ul></div>
         </div>
         <p class="muted small langs" data-i18n="sk.langs">Türkçe (anadil) · İngilizce (Upper Intermediate)</p>
